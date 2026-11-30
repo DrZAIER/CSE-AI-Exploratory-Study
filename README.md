@@ -100,13 +100,13 @@ Key results are also summarised in `Documentation/reproducibility_report.md`.
 
 ## 8. Citation
 
-If you use this package, please cite the manuscript and the repository. See `CITATION.cff`. The repository is available at https://github.com/DrZAIER/CSE-AI-Exploratory-Study. A DOI will be assigned when the archive is deposited on Zenodo; no DOI is claimed here.
+If you use this package, please cite the manuscript and the repository. See `CITATION.cff`. The repository is available at https://github.com/DrZAIER/CSE-AI-Exploratory-Study and archived on Zenodo under DOI 10.5281/zenodo.24687008.
 
 ## 9. Licence
 
 - Code: MIT (`LICENSE`).
 - Data and documentation: CC BY 4.0 (`DATA_LICENSE.md`).
-- The authors have approved these licences. Code and de-identified data are available in the GitHub repository; a Zenodo archive and DOI are pending.
+- The authors have approved these licences. Code and de-identified data are available in the GitHub repository and archived on Zenodo under DOI 10.5281/zenodo.24687008.
 
 ## 10. Contact
 

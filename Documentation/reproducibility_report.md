@@ -117,7 +117,7 @@ The audit covers:
 - Response-length counts are approximate whitespace-delimited Arabic tokens extracted from the PDF
   text layer; they are not formal morphological counts.
 - R 4.6.1 was used, not the originally reported R 4.3.1. The package versions are recorded.
-- The public repository and Zenodo DOI have not been created; these require author approval.
+- The public repository is https://github.com/DrZAIER/CSE-AI-Exploratory-Study; the Zenodo archive DOI is 10.5281/zenodo.24687008.
 
 ## 8. Conclusion
 

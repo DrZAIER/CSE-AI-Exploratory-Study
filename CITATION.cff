@@ -19,6 +19,7 @@ version: "1.0.0"
 date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/DrZAIER/CSE-AI-Exploratory-Study"
+doi: "10.5281/zenodo.24687008"
 type: software
 preferred-citation:
   type: article
@@ -34,4 +35,4 @@ preferred-citation:
       given-names: Firas
   journal: "Sex Education"
   year: 2026
-  notes: "Manuscript under revision; DOI not yet assigned."
+  notes: "Manuscript under revision; Zenodo DOI assigned."
