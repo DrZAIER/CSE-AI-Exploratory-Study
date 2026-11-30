@@ -1,0 +1,9 @@
+pct,band
+25,Poor
+25.0001,Average
+50,Average
+50.0001,Good
+75,Good
+75.0001,Very good
+90,Very good
+90.0001,Excellent

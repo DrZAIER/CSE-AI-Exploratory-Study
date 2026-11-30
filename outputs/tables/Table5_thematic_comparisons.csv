@@ -1,0 +1,9 @@
+Question,Domain,A median [IQR],B median [IQR],Median difference,Mean difference [95% CI],Exact p,Rank-biserial r,Bonferroni p,Smallest attainable p,n pairs (non-zero),Exploratory status
+Q1,Violence and safety,19.0 [16.5-24.5],17.0 [15.0-21.0],+0.0,"-1.7 [-6.4, +3.0]",.500,-0.67,1.000,.250,7 (3),Exploratory; Bonferroni threshold unattainable
+Q2,Skills for health and well-being,19.0 [16.5-21.0],17.0 [14.0-18.0],-3.0,"-3.1 [-5.8, -0.5]",.047,-0.89,.375,.016,7 (7),Exploratory; Bonferroni threshold unattainable
+Q3,Relationships,19.0 [16.0-21.5],20.0 [17.5-24.5],+3.0,"+2.1 [-2.4, +6.7]",.344,+0.52,1.000,.031,7 (6),Exploratory; Bonferroni threshold unattainable
+Q4,"Values, rights, and culture",24.0 [21.5-24.5],16.0 [14.5-21.0],-6.0,"-5.4 [-9.7, -1.1]",.062,-0.90,.500,.031,7 (6),Exploratory; Bonferroni threshold unattainable
+Q5,Gender,17.0 [14.0-21.0],21.0 [13.5-23.0],+0.0,"+0.6 [-5.3, +6.4]",1.000,+0.05,1.000,.031,7 (6),Exploratory; Bonferroni threshold unattainable
+Q6,Body and human development,18.0 [14.5-20.0],18.0 [18.0-21.0],+2.0,"+2.0 [-0.8, +4.8]",.188,+0.67,1.000,.031,7 (6),Exploratory; Bonferroni threshold unattainable
+Q7,Sexuality and sexual behaviour,14.0 [10.5-21.5],20.0 [19.0-21.5],+4.0,"+3.3 [-2.3, +8.8]",.297,+0.50,1.000,.016,7 (7),Exploratory; Bonferroni threshold unattainable
+Q8,Sexual and reproductive health,20.0 [16.0-24.0],19.0 [18.0-22.0],+0.0,"-0.6 [-4.2, +3.1]",.688,-0.27,1.000,.062,7 (5),Exploratory; Bonferroni threshold unattainable

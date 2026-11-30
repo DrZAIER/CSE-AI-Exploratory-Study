@@ -1,0 +1,9 @@
+quantity,value
+Primary question-level mean difference,-0.3571428571428559
+Primary question-level exact p,1
+Secondary evaluator-level mean difference,-0.35714285714285715
+Secondary evaluator-level exact p,0.484375
+Leave-one-rater-out question-level mean difference min,-0.6041666666666667
+Leave-one-rater-out question-level mean difference max,-0.10416666666666718
+Leave-one-question-out evaluator-level mean difference min,-0.8775510204081636
+Leave-one-question-out evaluator-level mean difference max,0.36734693877551045

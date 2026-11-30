@@ -1,0 +1,20 @@
+Public reanalysis of the CSE ChatGPT Arabic expert evaluation
+Started: 2026-11-30 15:05:13 
+R version: R version 4.6.1 (2026-06-24 ucrt) 
+
+
+Sourcing: analysis/01_data_cleaning.R 
+
+Sourcing: analysis/02_descriptive_analysis.R 
+
+Sourcing: analysis/03_comparative_analysis.R 
+
+Sourcing: analysis/04_reliability_analysis.R 
+
+Sourcing: analysis/03b_reproduction_check.R 
+
+Sourcing: analysis/05_sensitivity_analysis.R 
+
+Sourcing: analysis/06_tables_figures.R 
+
+Finished: 2026-11-30 15:05:42 

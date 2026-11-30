@@ -1,0 +1,22 @@
+﻿file,variable,description,type,allowed_values,n_missing
+scores_long.csv,rater_id,Anonymised evaluator code,character,R01-R07,0
+scores_long.csv,question_id,Question code,character,Q1-Q8,0
+scores_long.csv,domain,UNESCO CSE domain,character,8 domains,0
+scores_long.csv,core_topic,Core topic within domain,character,8 topics,0
+scores_long.csv,age_tier,Age tier as specified in the original protocol,character,"10-12, 12-15, 15-19 years",0
+scores_long.csv,condition,Prompting condition,character,A = question-only; B = role-and-constraint,0
+scores_long.csv,condition_label,Descriptive condition label,character,Question-only; Role-and-constraint,0
+scores_long.csv,response_id,Unique generated response,character,Q1_A ... Q8_B,0
+scores_long.csv,dimension,QAMAI dimension,character,Accuracy; Clarity; Relevance; Completeness; Usefulness,0
+scores_long.csv,score,QAMAI agreement rating,integer,1 = strongly disagree; 5 = strongly agree,0
+scores_long.csv,total,Total QAMAI score (sum of five items),integer,5-25,0
+scores_long.csv,total_pct,Normalised total score: ((total - 5) / 20) x 100,numeric,0-100,0
+scores_long.csv,quality_band,Author-defined descriptive band,character,Poor; Average; Good; Very good; Excellent,0
+scores_wide.csv,rater_id,Anonymised evaluator code,character,R01-R07,0
+scores_wide.csv,question_id,Question code,character,Q1-Q8,0
+scores_wide.csv,condition,Prompting condition,character,A; B,0
+scores_wide.csv,response_id,Unique generated response,character,Q1_A ... Q8_B,0
+scores_wide.csv,Accuracy ... Usefulness,Five QAMAI dimension scores,integer,1-5,0
+scores_wide.csv,total,Total QAMAI score,integer,5-25,0
+scores_wide.csv,total_pct,Normalised total score,numeric,0-100,0
+derived summary files,rater,Internal numeric code derived from rater_id; no additional information,integer,1-7,0

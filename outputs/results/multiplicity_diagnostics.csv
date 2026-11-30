@@ -1,0 +1,3 @@
+family,n_tests,bonferroni_threshold,n_pairs,min_attainable_two_sided_exact_p,attainable,note
+Overall + 5 dimensions (secondary),6,0.008333333333333333,8,0.0078125,TRUE,Overall is the single primary test; dimensions are secondary and descriptive.
+Eight CSE themes,8,0.00625,7,0.015625,FALSE,"With 7 non-zero pairs, the smallest exact two-sided p is .015625, above .00625; adjusted significance is unattainable."

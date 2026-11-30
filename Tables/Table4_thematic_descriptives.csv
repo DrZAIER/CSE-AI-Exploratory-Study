@@ -1,0 +1,9 @@
+Question,Domain,Topic,Age,Median_IQR_A,Mean_SD_A,Percent_A,Band_A,Median_IQR_B,Mean_SD_B,Percent_B,Band_B
+Q1,Violence and safety,Consent and boundaries,10-12 years,19.0 [16.5-24.5],18.7 (7.2),70.0,Good,17.0 [15.0-21.0],17.0 (6.5),60.0,Good
+Q2,Skills for health and well-being,Emotional management,10-12 years,19.0 [16.5-21.0],18.4 (4.9),70.0,Good,17.0 [14.0-18.0],15.3 (5.2),60.0,Good
+Q3,Relationships,Friendships,12-15 years,19.0 [16.0-21.5],18.4 (5.0),70.0,Good,20.0 [17.5-24.5],20.6 (4.4),75.0,Good
+Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,24.0 [21.5-24.5],22.3 (3.6),95.0,Excellent,16.0 [14.5-21.0],16.9 (6.6),55.0,Good
+Q5,Gender,Gender roles and stereotypes,12-15 years,17.0 [14.0-21.0],17.4 (5.3),60.0,Good,21.0 [13.5-23.0],18.0 (6.9),80.0,Very good
+Q6,Body and human development,Body image and puberty,12-15 years,18.0 [14.5-20.0],16.9 (6.1),65.0,Good,18.0 [18.0-21.0],18.9 (4.5),65.0,Good
+Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,14.0 [10.5-21.5],15.4 (7.5),45.0,Average,20.0 [19.0-21.5],18.7 (5.4),75.0,Good
+Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,20.0 [16.0-24.0],19.1 (6.1),75.0,Good,19.0 [18.0-22.0],18.6 (6.2),70.0,Good

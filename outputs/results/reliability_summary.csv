@@ -1,0 +1,7 @@
+metric,value,ci_low,ci_high,note
+Cronbach alpha,0.9636684060007024,0.9518271827829742,0.9733144015046956,112 rater-response vectors x 5 dimensions; Feldt CI
+"ICC(2,1)",0.04404854520071098,-0.0036200478087212453,0.16063397137288368,16 responses x 7 raters; total scores; absolute agreement
+"ICC(2,k)",0.243883528604351,-0.02590295425785198,0.5725815295000591,Average of 7 raters; absolute agreement
+"ICC(3,1) consistency",0.12666157629072272,0.002293039636047066,0.3637898361551158,Consistency-based single-rater ICC
+"ICC(3,k) consistency",0.5037763752851764,0.015833437257097183,0.8001060845829515,Consistency-based average-rater ICC
+Kendall W,0.25401856463663125,NA,NA,"chi-square = 26.67, df = 15, p = .032"

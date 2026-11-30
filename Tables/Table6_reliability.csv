@@ -1,0 +1,7 @@
+Metric,Estimate,95% CI,Note
+Cronbach alpha,0.964,0.952 to 0.973,112 rater-response vectors x 5 dimensions; Feldt CI
+"ICC(2,1)",0.044,-0.004 to 0.161,16 responses x 7 raters; total scores; absolute agreement
+"ICC(2,k)",0.244,-0.026 to 0.573,Average of 7 raters; absolute agreement
+"ICC(3,1) consistency",0.127,0.002 to 0.364,Consistency-based single-rater ICC
+"ICC(3,k) consistency",0.504,0.016 to 0.800,Consistency-based average-rater ICC
+Kendall W,0.254,-,"chi-square = 26.67, df = 15, p = .032"

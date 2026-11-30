@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the manuscript and the repository."
+title: "Quality of ChatGPT Responses to Comprehensive Sexuality Education Questions in Arabic: An Exploratory Expert Evaluation in Tunisia"
+abstract: "De-identified data, analysis code and outputs for an exploratory paired comparison of ChatGPT responses to eight Arabic CSE questions, rated by seven clinical sexologists."
+authors:
+  - family-names: Samaâli
+    given-names: Samir
+    orcid: "https://orcid.org/0000-0002-3310-0847"
+  - family-names: Badri
+    given-names: Talel
+    orcid: "https://orcid.org/0000-0002-6919-6940"
+  - family-names: Jaballah
+    given-names: Fares
+    orcid: "https://orcid.org/0000-0003-3429-0280"
+  - family-names: Zaier
+    given-names: Firas
+    orcid: "https://orcid.org/0009-0006-4887-1819"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/DrZAIER/CSE-AI-Exploratory-Study"
+type: software
+preferred-citation:
+  type: article
+  title: "Quality of ChatGPT Responses to Comprehensive Sexuality Education Questions in Arabic: An Exploratory Expert Evaluation in Tunisia"
+  authors:
+    - family-names: Samaâli
+      given-names: Samir
+    - family-names: Badri
+      given-names: Talel
+    - family-names: Jaballah
+      given-names: Fares
+    - family-names: Zaier
+      given-names: Firas
+  journal: "Sex Education"
+  year: 2026
+  notes: "Manuscript under revision; DOI not yet assigned."

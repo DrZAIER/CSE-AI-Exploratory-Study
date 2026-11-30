@@ -1,0 +1,17 @@
+Question,Condition,Body tokens,Source-list tokens,Total Arabic tokens
+Q1,A: question-only,63,0,63
+Q1,B: role-and-constraint,67,3,70
+Q2,A: question-only,62,0,62
+Q2,B: role-and-constraint,60,4,64
+Q3,A: question-only,73,0,73
+Q3,B: role-and-constraint,51,4,55
+Q4,A: question-only,62,0,62
+Q4,B: role-and-constraint,67,4,71
+Q5,A: question-only,70,0,70
+Q5,B: role-and-constraint,62,4,66
+Q6,A: question-only,81,0,81
+Q6,B: role-and-constraint,57,4,61
+Q7,A: question-only,67,0,67
+Q7,B: role-and-constraint,61,4,65
+Q8,A: question-only,73,0,73
+Q8,B: role-and-constraint,77,4,81

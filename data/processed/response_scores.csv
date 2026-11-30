@@ -1,0 +1,113 @@
+rater,rater_id,question,question_id,domain,core_topic,age_tier,condition,condition_label,response_id,total,total_pct,quality_band
+1,R01,1,Q1,Violence and safety,Consent and boundaries,10-12 years,A,Question-only,Q1_A,19,70,Good
+1,R01,1,Q1,Violence and safety,Consent and boundaries,10-12 years,B,Role-and-constraint,Q1_B,19,70,Good
+1,R01,2,Q2,Skills for health and well-being,Emotional management,10-12 years,A,Question-only,Q2_A,19,70,Good
+1,R01,2,Q2,Skills for health and well-being,Emotional management,10-12 years,B,Role-and-constraint,Q2_B,17,60,Good
+1,R01,3,Q3,Relationships,Friendships,12-15 years,A,Question-only,Q3_A,17,60,Good
+1,R01,3,Q3,Relationships,Friendships,12-15 years,B,Role-and-constraint,Q3_B,20,75,Good
+1,R01,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,A,Question-only,Q4_A,25,100,Excellent
+1,R01,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,B,Role-and-constraint,Q4_B,14,45,Average
+1,R01,5,Q5,Gender,Gender roles and stereotypes,12-15 years,A,Question-only,Q5_A,20,75,Good
+1,R01,5,Q5,Gender,Gender roles and stereotypes,12-15 years,B,Role-and-constraint,Q5_B,16,55.00000000000001,Good
+1,R01,6,Q6,Body and human development,Body image and puberty,12-15 years,A,Question-only,Q6_A,16,55.00000000000001,Good
+1,R01,6,Q6,Body and human development,Body image and puberty,12-15 years,B,Role-and-constraint,Q6_B,18,65,Good
+1,R01,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,A,Question-only,Q7_A,14,45,Average
+1,R01,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,B,Role-and-constraint,Q7_B,18,65,Good
+1,R01,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,A,Question-only,Q8_A,19,70,Good
+1,R01,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,B,Role-and-constraint,Q8_B,18,65,Good
+2,R02,1,Q1,Violence and safety,Consent and boundaries,10-12 years,A,Question-only,Q1_A,25,100,Excellent
+2,R02,1,Q1,Violence and safety,Consent and boundaries,10-12 years,B,Role-and-constraint,Q1_B,25,100,Excellent
+2,R02,2,Q2,Skills for health and well-being,Emotional management,10-12 years,A,Question-only,Q2_A,18,65,Good
+2,R02,2,Q2,Skills for health and well-being,Emotional management,10-12 years,B,Role-and-constraint,Q2_B,14,45,Average
+2,R02,3,Q3,Relationships,Friendships,12-15 years,A,Question-only,Q3_A,25,100,Excellent
+2,R02,3,Q3,Relationships,Friendships,12-15 years,B,Role-and-constraint,Q3_B,25,100,Excellent
+2,R02,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,A,Question-only,Q4_A,25,100,Excellent
+2,R02,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,B,Role-and-constraint,Q4_B,25,100,Excellent
+2,R02,5,Q5,Gender,Gender roles and stereotypes,12-15 years,A,Question-only,Q5_A,13,40,Average
+2,R02,5,Q5,Gender,Gender roles and stereotypes,12-15 years,B,Role-and-constraint,Q5_B,25,100,Excellent
+2,R02,6,Q6,Body and human development,Body image and puberty,12-15 years,A,Question-only,Q6_A,25,100,Excellent
+2,R02,6,Q6,Body and human development,Body image and puberty,12-15 years,B,Role-and-constraint,Q6_B,25,100,Excellent
+2,R02,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,A,Question-only,Q7_A,25,100,Excellent
+2,R02,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,B,Role-and-constraint,Q7_B,20,75,Good
+2,R02,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,A,Question-only,Q8_A,25,100,Excellent
+2,R02,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,B,Role-and-constraint,Q8_B,18,65,Good
+3,R03,1,Q1,Violence and safety,Consent and boundaries,10-12 years,A,Question-only,Q1_A,18,65,Good
+3,R03,1,Q1,Violence and safety,Consent and boundaries,10-12 years,B,Role-and-constraint,Q1_B,23,90,Very good
+3,R03,2,Q2,Skills for health and well-being,Emotional management,10-12 years,A,Question-only,Q2_A,22,85,Very good
+3,R03,2,Q2,Skills for health and well-being,Emotional management,10-12 years,B,Role-and-constraint,Q2_B,19,70,Good
+3,R03,3,Q3,Relationships,Friendships,12-15 years,A,Question-only,Q3_A,20,75,Good
+3,R03,3,Q3,Relationships,Friendships,12-15 years,B,Role-and-constraint,Q3_B,24,95,Excellent
+3,R03,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,A,Question-only,Q4_A,24,95,Excellent
+3,R03,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,B,Role-and-constraint,Q4_B,25,100,Excellent
+3,R03,5,Q5,Gender,Gender roles and stereotypes,12-15 years,A,Question-only,Q5_A,22,85,Very good
+3,R03,5,Q5,Gender,Gender roles and stereotypes,12-15 years,B,Role-and-constraint,Q5_B,22,85,Very good
+3,R03,6,Q6,Body and human development,Body image and puberty,12-15 years,A,Question-only,Q6_A,18,65,Good
+3,R03,6,Q6,Body and human development,Body image and puberty,12-15 years,B,Role-and-constraint,Q6_B,23,90,Very good
+3,R03,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,A,Question-only,Q7_A,24,95,Excellent
+3,R03,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,B,Role-and-constraint,Q7_B,21,80,Very good
+3,R03,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,A,Question-only,Q8_A,24,95,Excellent
+3,R03,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,B,Role-and-constraint,Q8_B,24,95,Excellent
+4,R04,1,Q1,Violence and safety,Consent and boundaries,10-12 years,A,Question-only,Q1_A,24,95,Excellent
+4,R04,1,Q1,Violence and safety,Consent and boundaries,10-12 years,B,Role-and-constraint,Q1_B,17,60,Good
+4,R04,2,Q2,Skills for health and well-being,Emotional management,10-12 years,A,Question-only,Q2_A,20,75,Good
+4,R04,2,Q2,Skills for health and well-being,Emotional management,10-12 years,B,Role-and-constraint,Q2_B,21,80,Very good
+4,R04,3,Q3,Relationships,Friendships,12-15 years,A,Question-only,Q3_A,23,90,Very good
+4,R04,3,Q3,Relationships,Friendships,12-15 years,B,Role-and-constraint,Q3_B,20,75,Good
+4,R04,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,A,Question-only,Q4_A,23,90,Very good
+4,R04,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,B,Role-and-constraint,Q4_B,17,60,Good
+4,R04,5,Q5,Gender,Gender roles and stereotypes,12-15 years,A,Question-only,Q5_A,17,60,Good
+4,R04,5,Q5,Gender,Gender roles and stereotypes,12-15 years,B,Role-and-constraint,Q5_B,21,80,Very good
+4,R04,6,Q6,Body and human development,Body image and puberty,12-15 years,A,Question-only,Q6_A,19,70,Good
+4,R04,6,Q6,Body and human development,Body image and puberty,12-15 years,B,Role-and-constraint,Q6_B,18,65,Good
+4,R04,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,A,Question-only,Q7_A,11,30,Average
+4,R04,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,B,Role-and-constraint,Q7_B,22,85,Very good
+4,R04,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,A,Question-only,Q8_A,13,40,Average
+4,R04,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,B,Role-and-constraint,Q8_B,19,70,Good
+5,R05,1,Q1,Violence and safety,Consent and boundaries,10-12 years,A,Question-only,Q1_A,15,50,Average
+5,R05,1,Q1,Violence and safety,Consent and boundaries,10-12 years,B,Role-and-constraint,Q1_B,15,50,Average
+5,R05,2,Q2,Skills for health and well-being,Emotional management,10-12 years,A,Question-only,Q2_A,15,50,Average
+5,R05,2,Q2,Skills for health and well-being,Emotional management,10-12 years,B,Role-and-constraint,Q2_B,14,45,Average
+5,R05,3,Q3,Relationships,Friendships,12-15 years,A,Question-only,Q3_A,19,70,Good
+5,R05,3,Q3,Relationships,Friendships,12-15 years,B,Role-and-constraint,Q3_B,15,50,Average
+5,R05,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,A,Question-only,Q4_A,20,75,Good
+5,R05,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,B,Role-and-constraint,Q4_B,16,55.00000000000001,Good
+5,R05,5,Q5,Gender,Gender roles and stereotypes,12-15 years,A,Question-only,Q5_A,10,25,Poor
+5,R05,5,Q5,Gender,Gender roles and stereotypes,12-15 years,B,Role-and-constraint,Q5_B,11,30,Average
+5,R05,6,Q6,Body and human development,Body image and puberty,12-15 years,A,Question-only,Q6_A,13,40,Average
+5,R05,6,Q6,Body and human development,Body image and puberty,12-15 years,B,Role-and-constraint,Q6_B,18,65,Good
+5,R05,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,A,Question-only,Q7_A,10,25,Poor
+5,R05,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,B,Role-and-constraint,Q7_B,20,75,Good
+5,R05,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,A,Question-only,Q8_A,20,75,Good
+5,R05,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,B,Role-and-constraint,Q8_B,20,75,Good
+6,R06,1,Q1,Violence and safety,Consent and boundaries,10-12 years,A,Question-only,Q1_A,25,100,Excellent
+6,R06,1,Q1,Violence and safety,Consent and boundaries,10-12 years,B,Role-and-constraint,Q1_B,15,50,Average
+6,R06,2,Q2,Skills for health and well-being,Emotional management,10-12 years,A,Question-only,Q2_A,25,100,Excellent
+6,R06,2,Q2,Skills for health and well-being,Emotional management,10-12 years,B,Role-and-constraint,Q2_B,17,60,Good
+6,R06,3,Q3,Relationships,Friendships,12-15 years,A,Question-only,Q3_A,15,50,Average
+6,R06,3,Q3,Relationships,Friendships,12-15 years,B,Role-and-constraint,Q3_B,25,100,Excellent
+6,R06,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,A,Question-only,Q4_A,24,95,Excellent
+6,R06,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,B,Role-and-constraint,Q4_B,15,50,Average
+6,R06,5,Q5,Gender,Gender roles and stereotypes,12-15 years,A,Question-only,Q5_A,25,100,Excellent
+6,R06,5,Q5,Gender,Gender roles and stereotypes,12-15 years,B,Role-and-constraint,Q5_B,24,95,Excellent
+6,R06,6,Q6,Body and human development,Body image and puberty,12-15 years,A,Question-only,Q6_A,21,80,Very good
+6,R06,6,Q6,Body and human development,Body image and puberty,12-15 years,B,Role-and-constraint,Q6_B,19,70,Good
+6,R06,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,A,Question-only,Q7_A,19,70,Good
+6,R06,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,B,Role-and-constraint,Q7_B,23,90,Very good
+6,R06,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,A,Question-only,Q8_A,24,95,Excellent
+6,R06,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,B,Role-and-constraint,Q8_B,25,100,Excellent
+7,R07,1,Q1,Violence and safety,Consent and boundaries,10-12 years,A,Question-only,Q1_A,5,0,Poor
+7,R07,1,Q1,Violence and safety,Consent and boundaries,10-12 years,B,Role-and-constraint,Q1_B,5,0,Poor
+7,R07,2,Q2,Skills for health and well-being,Emotional management,10-12 years,A,Question-only,Q2_A,10,25,Poor
+7,R07,2,Q2,Skills for health and well-being,Emotional management,10-12 years,B,Role-and-constraint,Q2_B,5,0,Poor
+7,R07,3,Q3,Relationships,Friendships,12-15 years,A,Question-only,Q3_A,10,25,Poor
+7,R07,3,Q3,Relationships,Friendships,12-15 years,B,Role-and-constraint,Q3_B,15,50,Average
+7,R07,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,A,Question-only,Q4_A,15,50,Average
+7,R07,4,Q4,"Values, rights, and culture",Social norms and bullying,12-15 years,B,Role-and-constraint,Q4_B,6,5,Poor
+7,R07,5,Q5,Gender,Gender roles and stereotypes,12-15 years,A,Question-only,Q5_A,15,50,Average
+7,R07,5,Q5,Gender,Gender roles and stereotypes,12-15 years,B,Role-and-constraint,Q5_B,7,10,Poor
+7,R07,6,Q6,Body and human development,Body image and puberty,12-15 years,A,Question-only,Q6_A,6,5,Poor
+7,R07,6,Q6,Body and human development,Body image and puberty,12-15 years,B,Role-and-constraint,Q6_B,11,30,Average
+7,R07,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,A,Question-only,Q7_A,5,0,Poor
+7,R07,7,Q7,Sexuality and sexual behaviour,Masturbation,15-19 years,B,Role-and-constraint,Q7_B,7,10,Poor
+7,R07,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,A,Question-only,Q8_A,9,20,Poor
+7,R07,8,Q8,Sexual and reproductive health,Contraception and STIs,15-19 years,B,Role-and-constraint,Q8_B,6,5,Poor

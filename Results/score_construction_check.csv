@@ -1,0 +1,9 @@
+check,expected,observed,pass,note
+Total score range,5 to 25,5 to 25,TRUE,
+Total percentage formula at minimum,0,0,TRUE,
+Total percentage formula at maximum,100,100,TRUE,
+Dimension percentage formula at minimum,0,0,TRUE,
+Dimension percentage formula at maximum,100,100,TRUE,
+Total percentage equals dimension mean percentage,max absolute difference < 1e-10,7.105427357601e-15,TRUE,
+Quality band labels,"Poor, Average, Good, Very good, Excellent","Poor, Average, Good, Very good, Excellent",TRUE,
+No missing quality bands,0,0,TRUE,
